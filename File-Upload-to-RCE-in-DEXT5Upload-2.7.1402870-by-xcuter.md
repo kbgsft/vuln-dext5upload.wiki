@@ -27,7 +27,7 @@ And the recently added SetUploadCheckFileExtension() function can also be bypass
 
 
 ## 4. How to find this vulnerability?
-The "Web Security Checker" automatically diagnoses vulnerabilities in Web services.
+- The "Web Security Checker" automatically diagnoses vulnerabilities in Web services.
 It can diagnose the following vulnerabilities : SQL Injection, XSS, LFI, RFI, SSRF, File Upload, File Download, XXE, Command Injection, File management, Direcroty Listing, Source Code Disclosure, URL Redirection, Insecure SSL/TLS, Mixed Content, Specific Vulnerabilities(CVE ShellShock, etc.)
 
 > https://www.ncloud.com/product/security/webSecurityChecker
