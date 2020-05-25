@@ -3,6 +3,8 @@
 - A Remote code execution(RCE) vulnerability exists in DEXT5 Upload 2.7.1402870(last version) and earlier.
 An attacker can upload a malicious PHP code file via the dext5handler.jsp handler.
 And the recently added SetUploadCheckFileExtension() function can also be bypassed.
+- CVE : [CVE-2020-13442](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-13442)
+
 
 ## 2. Payloads
 - dext5CMD --> uploadPRequest
@@ -27,7 +29,7 @@ And the recently added SetUploadCheckFileExtension() function can also be bypass
 
 
 ## 4. How to find this vulnerability?
-- The "Web Security Checker" automatically diagnoses vulnerabilities in Web services.
+- The "Web Security Checker" automatically diagnoses vulnerabilities in web services.
 It can diagnose the following vulnerabilities : SQL Injection, XSS, LFI, RFI, SSRF, File Upload, File Download, XXE, Command Injection, File management, Direcroty Listing, Source Code Disclosure, URL Redirection, Insecure SSL/TLS, Mixed Content, Specific Vulnerabilities(CVE ShellShock, etc.)
 
 - > https://www.ncloud.com/product/security/webSecurityChecker
