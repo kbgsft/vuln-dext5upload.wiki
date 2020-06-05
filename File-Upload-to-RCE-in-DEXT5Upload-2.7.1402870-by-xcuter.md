@@ -1,8 +1,8 @@
 ## 1. Summary
 - DEXT5Upload is a web component that can transfer large files.
 - A Remote code execution(RCE) vulnerability exists in DEXT5 Upload 2.7.1402870(last version) and earlier.
-An attacker can upload a malicious PHP code file via the dext5handler.jsp handler.
-And the recently added SetUploadCheckFileExtension() function can also be bypassed.
+An attacker can upload a malicious PHP/JSP/ASP/ASPX file via the dext5handler handler.
+In addition, The recently added SetUploadCheckFileExtension() function can also be bypassed.
 - CVE : [CVE-2020-13442](https://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE-2020-13442)
 
 
