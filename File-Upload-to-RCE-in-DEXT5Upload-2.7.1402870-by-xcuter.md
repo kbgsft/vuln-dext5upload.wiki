@@ -15,7 +15,7 @@ In addition, The recently added SetUploadCheckFileExtension() function can also 
 
 
 ## 3. Proof
-- vulnerability version(latest)
+- vulnerable version(latest)
 [![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/0.version.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/0.version.png)
 
 - webshell upload packet (a part of the packet for security)
