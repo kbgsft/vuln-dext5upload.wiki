@@ -36,6 +36,6 @@ It can diagnose the following vulnerabilities : SQL Injection, XSS, LFI, RFI, SS
 
 
 ## 5. Discoverer
-- Kang Bong Goo( xcuter ) in NBP( NAVER BUSINESS PLATFORM )
+- Kang Bong Goo( xcuter ) in NAVER
 - Security Engineer
 - Service : https://www.ncloud.com, https://www.naver.com
