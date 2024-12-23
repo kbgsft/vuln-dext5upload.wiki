@@ -22,7 +22,6 @@ In addition, The recently added SetUploadCheckFileExtension() function can also 
 [![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/1.request_packet.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/1.request_packet.png)
 
 - Response packet after upload
-
 [![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/2.response_packet.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/2.response_packet.png)
 
 - Launch webshell
