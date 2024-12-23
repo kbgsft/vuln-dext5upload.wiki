@@ -21,8 +21,8 @@ In addition, The recently added SetUploadCheckFileExtension() function can also 
 - webshell upload packet (a part of the packet for security)
 [![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/1.request_packet.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/1.request_packet.png)
 
-- webshell upload packet (a part of the packet for security)
-[![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/1.request_packet.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/1.request_packet.png)
+- Response packet after upload
+[![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/2.response_packet.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/2.response_packet.png)
 
 - Launch webshell
 [![](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/3.webshell.png)](https://raw.githubusercontent.com/kbgsft/vuln-dext5upload/master/3.webshell.png)
